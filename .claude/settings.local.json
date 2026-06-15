@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/user/**)",
+      "Read(//home/**)",
+      "Read(//f//**)",
+      "WebFetch(domain:day.js.org)",
+      "WebSearch",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:www.talvbansal.me)",
+      "WebFetch(domain:softteco.com)",
+      "WebFetch(domain:time2hack.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:generalistprogrammer.com)",
+      "WebFetch(domain:you-dont-need.github.io)"
+    ]
+  }
+}
